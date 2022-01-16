@@ -9,7 +9,7 @@ This is the sidebar
 
 - [Sample code](https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code)
 
-- [How to use the library]()https://github.com/RomainVialard/SharedContactsApp/wiki/Definitions<br>
+- [How to use the library](https://github.com/RomainVialard/SharedContactsApp/wiki/Definitions)<br>
  [Base Classes](https://github.com/RomainVialard/SharedContactsApp/wiki/Base-Classes)<br>
  [Class SharedContactsApp](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-SharedContactsApp)<br>
  [Class Contact](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-Contact)
