@@ -10,6 +10,6 @@ This is the sidebar
 - [Sample code](https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code)
 
 - [[How to use the library]]<br>
- Base Classes<br>
+ [Base Classes](https://github.com/RomainVialard/SharedContactsApp/wiki/Base-Classes)<br>
  Class SharedContactsApp<br>
  Class Contact
