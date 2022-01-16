@@ -2,7 +2,7 @@ Open your Google Apps Script project and click Libraries to add a new library.
 
 ![Add library step 1](https://user-images.githubusercontent.com/12572734/149659512-f5a41156-e01d-4343-b0d7-59a4d4877539.png)
 
-Enter the following Script ID / Library ID:<br>
+Enter the following Script ID / Library ID: (triple-click to select all of it)<br>
 `1IuK9RlJf-3rLdKQdeUXyaOq-RsMg2UXwSUHn0JOADr9TyPAVQKRjtdbE`
 
 ![image](https://user-images.githubusercontent.com/12572734/149659608-41932658-77ce-47e7-b703-652296404141.png)
