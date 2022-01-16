@@ -1,6 +1,5 @@
 ### Simple
-If you only have a few Domain Shared Contacts then this simple code can be used to verify that the library has been set up correctly.<br>
-When you select the function to run and click the **Run** button, you will be asked to authorise your script to run with your account.<br>
+If you only have a few Domain Shared Contacts then this simple code can be used to verify that the library has been set up correctly. When you select the function to run and click the **Run** button, you will be asked to authorise your script to run with your account.<br>
 Depending on how many contacts you have, the test run may take a long time.
 
     function listContacts() {
