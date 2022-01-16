@@ -1,4 +1,4 @@
-This is the sidebar
+You should really read the documentation
 - [Preparation](https://github.com/RomainVialard/SharedContactsApp/wiki/0.-Preparation)<br>
  [1. Add library](https://github.com/RomainVialard/SharedContactsApp/wiki/1.-Add-library)<br>
  [2. Create project](https://github.com/RomainVialard/SharedContactsApp/wiki/2.-Create-project)<br>
