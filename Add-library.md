@@ -9,5 +9,5 @@ Enter the following Script ID / Library ID: (triple-click to select all of it)<b
 
 
 Use the latest version of the library (34 or more).<br>
-Don't change the identifier, as that is how you refer to the library.
+Don't change the identifier, as that is how you refer to the library in your script.
 
