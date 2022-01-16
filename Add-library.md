@@ -9,5 +9,5 @@ Enter the following Script ID / Library ID: (triple-click to select all of it)<b
 
 
 Use the latest version of the library (34 or more).<br>
-Don't change the identifier, as that is how you refer to the library in your script.
+Don't change the identifier, as that is [how you refer to the library](https://developers.google.com/apps-script/guides/libraries#new-editor_1) in your script.
 
