@@ -11,5 +11,5 @@ This is the sidebar
 
 - [[How to use the library]]<br>
  [Base Classes](https://github.com/RomainVialard/SharedContactsApp/wiki/Base-Classes)<br>
- Class SharedContactsApp<br>
- Class Contact
+ [Class SharedContactsApp](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-SharedContactsApp)<br>
+ [Class Contact](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-Contact)
