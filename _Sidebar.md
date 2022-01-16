@@ -13,3 +13,5 @@ This is the sidebar
  [Base Classes](https://github.com/RomainVialard/SharedContactsApp/wiki/Base-Classes)<br>
  [Class SharedContactsApp](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-SharedContactsApp)<br>
  [Class Contact](https://github.com/RomainVialard/SharedContactsApp/wiki/Class-Contact)
+
+- [Change log](https://github.com/RomainVialard/SharedContactsApp/wiki/Change-log)
