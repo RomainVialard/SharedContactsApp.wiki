@@ -21,7 +21,14 @@ Here's a simple sample code with paging, which also grabs a few more attributes.
           Logger.log(contacts[i].getId());
           Logger.log(contacts[i].getGivenName());
           Logger.log(contacts[i].getFamilyName());
-          Logger.log(contacts[i].getEmails());
+          var emails = contacts[i].getEmails();
+          for (var j in emails) {
+            Logger.log(emails[j].getAddress());
+            email = emails[j].getAddress();
+          }
+          // Turn the variables into an array so it can be reused
+          var contact = [id, firstname, lastname, email];
+          Logger.log(contact);
         }
       } while (token != null);
     }
