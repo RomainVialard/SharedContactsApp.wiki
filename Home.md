@@ -1,4 +1,4 @@
-Welcome to the SharedContactsApp wiki!
+Welcome to the SharedContactsApp library wiki!
 
 There are a few steps before you can use the library in your script.
 
