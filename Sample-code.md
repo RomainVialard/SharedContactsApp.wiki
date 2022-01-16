@@ -60,7 +60,7 @@ Took a long time before I figured out where my mistakes were, but now it works! 
       do {
         var result = SharedContactsApp.getContactsForPaging(token);
     
-        var contacts = result.getContacts(); // I thought this was an array, but I was wrong
+        var contacts = result.getContacts(); // I thought this was an array with data I could re-use like my old code, but it perhaps lists only contact Ids?
     
         token = result.getToken();
         if (contacts && contacts.length > 0) {
