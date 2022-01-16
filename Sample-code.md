@@ -22,7 +22,7 @@ Here's a simple sample code with paging, which also grabs a few more attribute, 
     function listAllContacts() {
       var contacts = null;
       var token = null;
-      var contactsArray = [["Id", "GivenName", "FamilyName", "Email"]];
+      var contactsArray = [["Id", "GivenName", "FamilyName", "Email"]]; // Set up the array
       do {
         var result = SharedContactsApp.getContactsForPaging(token);
         contacts = result.getContacts();
@@ -39,10 +39,10 @@ Here's a simple sample code with paging, which also grabs a few more attribute, 
           // Turn the variables into an array so it can be reused
           var contact = [id, firstname, lastname, email];
           Logger.log(contact);
-          contactsArray.push([id, firstname, lastname, email])
+          contactsArray.push([id, firstname, lastname, email]); // Push each contact into the larger array
         }
       } while (token != null);
-      Logger.log(contactsArray); // Not sure if this is an array, or array of arrays.
+      Logger.log(contactsArray); // Not sure if this is an array, or array of arrays? I think the latter
     }
 
 ### Export data to Google Sheet
