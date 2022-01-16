@@ -7,7 +7,7 @@ This is the sidebar
  [Assign project to your script](https://github.com/RomainVialard/SharedContactsApp/wiki/5.-Assign-project-to-your-script)<br>
  [Set script to use old runtime (not V8)](https://github.com/RomainVialard/SharedContactsApp/wiki/6.-Set-script-to-use-old-runtime-(not-V8))
 
-- [[Sample code]](https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code)
+- [Sample code](https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code)
 
 - [[How to use the library]]<br>
  Base Classes<br>
