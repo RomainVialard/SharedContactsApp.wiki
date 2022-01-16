@@ -1,13 +1,20 @@
 ### Simple
 If you only have a few Domain Shared Contacts then this simple code can be used to verify that the library has been set up correctly.<br>
 When you select the function to run and click the **Run** button, you will be asked to authorise your script to run with your account.<br>
-Depending on how many contacts you have, that test run may take a long time.
+Depending on how many contacts you have, the test run may take a long time.
 
     function listContacts() {
       var contacts = SharedContactsApp.getContacts();
       for (i in contacts) {
         Logger.log(contacts[i].getFullName());
       }
+    }
+
+### Here's an example of how to change the title of a contact.
+
+    function changeJobTitle() {
+      var contact = SharedContactsApp.getContactById('29b752309308b10');
+      profile.setJobTitle('Google Apps Expert');
     }
 
 ### If you have many contacts, you need paging, or the code will timeout.<br>
@@ -37,13 +44,6 @@ Here's a simple sample code with paging, which also grabs a few more attribute, 
         }
       } while (token != null);
       Logger.log(contactsArray); // Not sure if this is an array, or array of arrays.
-    }
-
-### Here's an example of how to change the title of a contact.
-
-    function changeJobTitle() {
-      var contact = SharedContactsApp.getContactById('29b752309308b10');
-      profile.setJobTitle('Google Apps Expert');
     }
 
 ### Export data to Google Sheet
