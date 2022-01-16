@@ -8,5 +8,6 @@ Enter the following Script ID / Library ID: (triple-click to select all of it)<b
 ![image](https://user-images.githubusercontent.com/12572734/149659608-41932658-77ce-47e7-b703-652296404141.png)
 
 
-Use the latest version of the library (34 or more).
+Use the latest version of the library (34 or more).<br>
+Don't change the identifier, as that is how you refer to the library.
 
