@@ -26,3 +26,10 @@ Here's a simple sample code with paging.
 When you select the function to run and click the **Run** button, you will be asked to authorise your script to run with your account.
 
 Depending on how many contacts you have, that test run may take a long time.
+
+Here's an example of how to change the title of a contact.
+
+    function changeJobTitle() {
+      var contact = SharedContactsApp.getContactById('29b752309308b10');
+      profile.setJobTitle('Google Apps Expert');
+    }
