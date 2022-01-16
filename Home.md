@@ -8,3 +8,5 @@ There are a few steps before you can use the library in your script.
 4. [Create Oauth credentials](https://github.com/RomainVialard/SharedContactsApp/wiki/4.-Create-Oauth-credentials)
 5. [Assign project to your script](https://github.com/RomainVialard/SharedContactsApp/wiki/5.-Assign-project-to-your-script)
 6. [Set script to use old runtime (not V8)](https://github.com/RomainVialard/SharedContactsApp/wiki/6.-Set-script-to-use-old-runtime-(not-V8))
+
+Sample code to verify that the library works.
