@@ -9,4 +9,4 @@ There are a few steps before you can use the library in your script.
 5. [Assign project to your script](https://github.com/RomainVialard/SharedContactsApp/wiki/5.-Assign-project-to-your-script)
 6. [Set script to use old runtime (not V8)](https://github.com/RomainVialard/SharedContactsApp/wiki/6.-Set-script-to-use-old-runtime-(not-V8))
 
-[Sample code[(https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code) to verify that the library works.
+[Sample code](https://github.com/RomainVialard/SharedContactsApp/wiki/Sample-code) to verify that the library works.
