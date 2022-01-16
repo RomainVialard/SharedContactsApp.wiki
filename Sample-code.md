@@ -8,7 +8,7 @@ If you only have a few Domain Shared Contacts then this simple code can be used 
     }
 
 But, if you have many contacts, you need paging, or the code will timeout.<br>
-Here's a simple sample code with paging.
+Here's a simple sample code with paging, which also grabs a few more attributes.
 
     function listAllContacts() {
       var contacts = null;
@@ -18,7 +18,10 @@ Here's a simple sample code with paging.
         contacts = result.getContacts();
         token = result.getToken();
         for (var i = 0; i < contacts.length; i++) {
-          Logger.log(contacts[i].getFullName());
+          Logger.log(contacts[i].getId());
+          Logger.log(contacts[i].getGivenName());
+          Logger.log(contacts[i].getFamilyName());
+          Logger.log(contacts[i].getEmails());
         }
       } while (token != null);
     }
