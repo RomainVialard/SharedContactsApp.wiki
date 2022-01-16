@@ -1,3 +1,4 @@
+# Base Classes
 | Class | Description |
 | --------------- | --------------- |
 | SharedContactsApp | Provides access to the Shared Contacts API |
